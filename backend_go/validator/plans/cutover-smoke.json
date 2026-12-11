@@ -1,0 +1,13 @@
+{
+  "name": "cutover-smoke",
+  "scenarios": [
+    {
+      "name": "full-week-reference",
+      "fork_sim_code": "full-week-sim-3",
+      "steps": 2,
+      "reference_python_sim": "full-week-sim-3",
+      "cognition_workers": 8,
+      "run_mode": "research"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "cutover-gate",
+  "scenarios": [
+    {
+      "name": "small-town-headless",
+      "fork_sim_code": "base_the_ville_isabella_maria_klaus",
+      "steps": 5,
+      "cognition_workers": 8,
+      "run_mode": "research"
+    },
+    {
+      "name": "n25-daytime",
+      "fork_sim_code": "base_the_ville_n25",
+      "steps": 3,
+      "cognition_workers": 12,
+      "run_mode": "research"
+    },
+    {
+      "name": "full-week-reference",
+      "fork_sim_code": "full-week-sim-3",
+      "steps": 2,
+      "reference_python_sim": "full-week-sim-3",
+      "cognition_workers": 8,
+      "run_mode": "research"
+    }
+  ]
+}

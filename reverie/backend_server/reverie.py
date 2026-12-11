@@ -292,6 +292,9 @@ class ReverieServer:
     # <sim_folder> points to the current simulation folder.
     sim_folder = f"{fs_storage}/{self.sim_code}"
 
+    # Ensure the movement directory exists.
+    os.makedirs(f"{sim_folder}/movement", exist_ok=True)
+
     # When a persona arrives at a game object, we give a unique event
     # to that object. 
     # e.g., ('double studio[...]:bed', 'is', 'unmade', 'unmade')
